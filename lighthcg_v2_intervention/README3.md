@@ -22,7 +22,7 @@ $$
 r= z-\hat{z} ; \quad r: \text{residual}, \quad r= \mu+\epsilon ; \quad E(\epsilon)=0, \epsilon: \text{noise variable}
 $$
 
-<br> <div align="justify"> In LightHCG intervention simulations, bias terms: μ are approximated using the sample mean from residuals: r. Adding the approximated bias term: μ to ẑ, significance of intervention within causal latent space was enhanced, leading to better visual simulation results for practical implementations.
+<sub> <div align="justify"> In LightHCG intervention simulations, bias terms: μ are approximated using the sample mean from residuals: r. Adding the approximated bias term: μ to ẑ, significance of intervention within causal latent space was enhanced, leading to better visual simulation results for practical implementations.
 </div>
 
 <br> <div align="center">
