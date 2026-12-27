@@ -31,4 +31,6 @@ For more specific details, please refer to the preprint article [arXiv:2512.0243
 
 - Intervention Analysis: Glaucoma intervention analysis (causal intervention for treatment simulation or glaucoma progression simulation) algorithm and examples [lighthcg_v2_intervention file](https://github.com/Daeyoung25-Kim/LightHCG/blob/main/lighthcg_v2_intervention/README3.md)
 
+- LightHCG_v2(version 2,  ACRIMA-based) expanded to RIM-ONE DL dataset analysis: [lighthcg_v2_rim_one_dl_expanded_file]()
+
 Thank you!
