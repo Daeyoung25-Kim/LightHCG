@@ -21,7 +21,7 @@
 <br>
 <br>
 
-**[1] Kim, D. (2025). LightHCG: a Lightweight yet powerful HSIC Disentanglement based Causal Glaucoma Detection Model framework. arXiv preprint arXiv:2512.02437.**
+**[1] Kim, D. (2025). LightHCG: a Lightweight yet powerful HSIC Disentanglement based Causal Glaucoma Detection Model framework. arXiv preprint arXiv:2512.02437. https://arxiv.org/abs/2512.02437**
 
 <br>
 
